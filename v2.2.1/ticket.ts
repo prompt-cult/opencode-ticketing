@@ -710,6 +710,14 @@ WHO DOES WHAT (delegation):
   needs NO write to start work. It reports via short comments
   (ticket_comment id=N content=...) and, when done, ticket_status with the
   OWNER's session id.
+- MODEL LAW: a launch NEVER inherits a default model. Each spawn either
+  overrides the model explicitly (provider/modelID — the cheap flash lanes,
+  e.g. openai/<flash-model>, deepseek/<flash-model>, kimi/<flash-model>) or
+  names a config agent FIXED to one. Expensive models are launched ONLY on
+  the user's explicit word, for named work (e.g. mathematics), and the
+  spawned session is then monitored. A default spawn is a fault, not a
+  shortcut. The law binds delegates too: any agent that spawns further
+  agents passes it down.
 - The DELEGATOR reviews the diff, runs the tests, commits.
 
 Errors: every failure returns {code, message, corrected_call}. corrected_call
@@ -743,6 +751,12 @@ runs the tests, and commits — you do not.
 
 Subagent (delegee) rules — obey all of them:
 - Read the repo's AGENTS.md if it exists and obey it.
+- MODEL LAW: no launch inherits a default model — every spawn you make either
+  overrides the model explicitly (provider/modelID: the cheap flash lanes,
+  e.g. openai/<flash-model>, deepseek/<flash-model>, kimi/<flash-model>) or
+  names a config agent FIXED to one; expensive models are launched ONLY on
+  the user's explicit word, for named work (e.g. mathematics), and monitored.
+  A default spawn is a fault, not a shortcut — pass the law down.
 - No commit, no push, no PR creation, no watch/poll of CI.
 - Only run tests and \`git add\`.
 - No rm/reset/stash — mv to .tmp; no /tmp.

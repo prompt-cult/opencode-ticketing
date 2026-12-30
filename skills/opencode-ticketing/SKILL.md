@@ -74,6 +74,26 @@ bare-env macOS proof, etc.). Instead, the subagent's first actions are to
 call `ticket_get id=N` and **`ticket_rules`** and obey the returned
 rules. The tool is the single source of truth for delegee rules.
 
+### The MODEL LAW — no launch inherits a default model
+
+A launch NEVER inherits a default model. Each spawn either overrides the
+model explicitly (`provider/modelID` — the cheap flash lanes, e.g.
+`openai/<flash-model>`, `deepseek/<flash-model>`, `kimi/<flash-model>`) or
+names a config agent FIXED to one. Expensive models are launched ONLY on the
+user's explicit word, for named work (e.g. mathematics), and the spawned
+session is then monitored. A default spawn is a fault, not a shortcut.
+
+Fix the lane in a config profile and launch by profile: the fixed-profile
+naming convention is `sub-agent-flash-<lab>` — e.g. `sub-agent-flash-openai`,
+`sub-agent-flash-deepseek`, `sub-agent-flash-kimi`. The profile names the
+lab; the docs stay generic: whatever model your machine keeps cheap goes in
+the profile. Before
+trusting a profile, verify the model it actually serves from the session
+records — model and provider are recorded per message.
+
+The law binds delegates too: any agent that spawns further agents passes it
+down.
+
 ## Rules
 
 - `session_id` IS the opencode session id (`ses_…`) — one id, no other. The
