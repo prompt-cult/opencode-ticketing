@@ -89,7 +89,10 @@ override): one database in the config tree, every repo points at it.
 
 - [`skills/opencode-ticketing/SKILL.md`](https://github.com/prompt-cult/opencode-ticketing/blob/main/skills/opencode-ticketing/SKILL.md) —
   the ticketing workflow: ticket → numbered todo → delegate by ticket
-  number → todos close tickets automatically.
+  number → todos close tickets automatically. It also carries the
+  delegation guidance: the delegation tone rule, the four-part delegate
+  steer with sender-side before/after examples, the in-flight thinking
+  review, and design-pivot deletion with indicative placeholder tests.
 - `v2.2.1/` — the current release for **opencode 2.2** (self-contained:
   `ticket.ts` inlines the TicketStore, no `lib/` import; `todo-protocol.ts`
   rewrites the `todowrite` description to the flush/deque protocol).
