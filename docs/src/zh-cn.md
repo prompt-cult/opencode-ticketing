@@ -77,7 +77,9 @@ Ticket 数据库位于
 
 - [`skills/opencode-ticketing/SKILL.md`](https://github.com/prompt-cult/opencode-ticketing/blob/main/skills/opencode-ticketing/SKILL.md) —
   ticketing 工作流：ticket → 编号 todo → 按 ticket 编号委派 →
-  todos 自动关闭 ticket。
+  todos 自动关闭 ticket。它还承载委派指引：委派语气规则、四段式
+  委派提示及其发送端前后对照示例、在途思考评审，以及设计转向时的
+  删除与指示性占位测试规则。
 - `v2.2.1/` — **opencode 2.2** 的当前发布版（自包含：`ticket.ts`
   内联 TicketStore,无 `lib/` 导入；`todo-protocol.ts` 将
   `todowrite` 描述重写为 flush/deque 协议）。
